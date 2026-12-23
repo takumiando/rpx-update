@@ -1,0 +1,6 @@
+*.exe
+*.bin
+
+# Files from the Windows release archive
+/README.txt
+/support/
